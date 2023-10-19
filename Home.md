@@ -2,3 +2,6 @@
 
 
 [Handmatige test](https://github.com/Khdulkadir/all-human-wcag-audit/wiki/2.-Handmatige-test)
+
+
+[Kleurcontrast test](https://github.com/Khdulkadir/all-human-wcag-audit/wiki/3.-Kleurcontrast-test)
