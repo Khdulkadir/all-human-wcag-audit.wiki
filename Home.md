@@ -5,3 +5,5 @@
 
 
 [Kleurcontrast test](https://github.com/Khdulkadir/all-human-wcag-audit/wiki/3.-Kleurcontrast-test)
+
+[Reflectie](https://github.com/Khdulkadir/all-human-wcag-audit/wiki/4.-Reflectie)
